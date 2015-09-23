@@ -12,11 +12,12 @@ The following shows the solutions at t=1 using different orders for the basis po
 
 ![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/sanitycheck.png)
 
-![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/sinadvord3.gif)
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/sinadvord3.gif)    
 Example of advection of the sin fct, polynomials of order 3
 
-![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/riemannshock8.gif)
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/riemannshock8.gif)     
 Example of advection of the 1d riemann problem, polynomials of order 3
+There's a problem with the BC :<
 
 Full implementation is on the code and more details can be on "Nodal Discontinuous Galerkin Methods" by Jan S. Hesthaven.            
 
