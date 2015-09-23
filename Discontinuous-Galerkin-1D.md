@@ -1,8 +1,8 @@
 Implementation details and results of nodal DG 1D.
 
-Solving linear advection PDE: 
+Solving linear advection PDE:      
 
-$$\frac{\partial u}{\partial t} + \frac{\partial f(u)}{\partial x} = 0$$
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/ad1d.png)
 
 where f(u) = **a**u, **a** a real number.
 
