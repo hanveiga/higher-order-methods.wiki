@@ -10,11 +10,7 @@ For the first case we let **u_0 = sin(pi*x)**
 
 The following shows the solutions at t=1 using different orders for the basis polynomials, compared to the real solution:
 
-
-
-
-
-
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/sanitycheck.png)
 
 
 Full implementation is on the code and more details can be on "Nodal Discontinuous Galerkin Methods" by Jan S. Hesthaven.            
