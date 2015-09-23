@@ -17,8 +17,8 @@ The following shows the solutions at t=1 using different orders for the basis po
 
 
 
-Full implementation is on the code and more details can be on "Nodal Discontinuous Galerkin Methods" by Jan S. Hesthaven.
+Full implementation is on the code and more details can be on "Nodal Discontinuous Galerkin Methods" by Jan S. Hesthaven.            
 
-**Polynomial basis:** Jacobi polynomials
-**Time integration:** Runge Kutta 4th order
-**Flux:** Central or Upwind
+**Polynomial basis:** Jacobi polynomials     
+**Time integration:** Runge Kutta 4th order         
+**Flux:** Central or Upwind        
