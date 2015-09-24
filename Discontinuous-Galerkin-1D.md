@@ -8,7 +8,7 @@ where f(u) = **a**u, **a** a real number.
 
 For the first case we let **u_0 = sin(pi*x)**
 
-The following shows the L2-error at t=0.5 using different orders for the basis polynomials:
+The following shows the L2-error at t=0.5 using different order N for the basis polynomials and number of elements K:
 
 | N\K | 10 | 20 | 40 |
 |---|:---:|:---:|:---:|
