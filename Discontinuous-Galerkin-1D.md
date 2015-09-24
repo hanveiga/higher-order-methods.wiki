@@ -8,9 +8,14 @@ where f(u) = **a**u, **a** a real number.
 
 For the first case we let **u_0 = sin(pi*x)**
 
-The following shows the solutions at t=1 using different orders for the basis polynomials, compared to the real solution:
+The following shows the L2-error at t=0.5 using different orders for the basis polynomials:
 
-![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/sanitycheck.png)
+| N\K | 10 | 20 | 40 |
+|---|:---:|:---:|:---:|
+|3  |2.92e-05 | 3.35e-06 | 4.12e-07|
+|5 | 2.50e-10 | 1.15e-06 | 13092.67 |
+|7 | 7.08e-11 | 0.05 |, 7.12e+23|
+|9 | 3.12e-12 | 29.37 | 4.94e+36 |
 
 ![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/sinadvord3.gif)    
 Example of advection of the sin fct, polynomials of order 3
