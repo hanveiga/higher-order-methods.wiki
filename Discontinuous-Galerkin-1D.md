@@ -8,20 +8,27 @@ where f(u) = **a**u, **a** a real number.
 
 For the first case we let **u_0 = sin(pi*x)**
 
+##L2-error at t=0.1
+The following shows the global L2-error at t=0.1 using different order N for the basis polynomials and number of elements K:
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/l2norm.png)
+
+| N\k | 2 | 4| 8 | 10 | 16 | 20 | 40 |
+|----|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 8 | 1.96e-08 | 1.10e-10 | 4.86e-13 | 2.39e-13 | 2.29e-14 | 7.38e-15 | 9.18e-16 |
+| 3 | 1.70e-02 | 1.57e-03 | 1.71e-04 | 8.42e-05 | 1.85e-05 | 9.13e-06 | 1.06e-06 |
+| 5 | 1.39e-04 | 5.55e-06 | 1.14e-07 | 4.58e-08 | 3.71e-09 | 1.26e-09 | 3.58e-11 |
+| 7 | 5.01e-07 | 9.60e-09 | 5.68e-11 | 1.47e-11 | 4.92e-13 | 1.21e-13 | 1.33e-15 |
+
+##L2-error at t=0.5
 The following shows the global L2-error at t=0.5 using different order N for the basis polynomials and number of elements K:
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/l2norm.png)
 
-| N\K | 2 |  4 | 8 | 10 |
-|---|:---:|:---:|:---:|:---:|
-|3 | 0.029 | 8.7e-04 | 6.11e-05 | 2.92e-05 | 6.71e-06 | 3.35e-06 | 4.12e-07|
-|5 | 3.67e-05| 5.95e-08| 2.90e-10 | 2.50e-10 | 3.27e-08 | 1.15e-06 | 13092.67 |
-|7 | 7.17e-09| 8.77e-13 | 1.88e-12 |7.08e-11 | 7.03e-06 | 0.05 | 7.12e+23|
-
-| N\K | 16 | 20 | 40 |
-|---|:---:|:---:|:---:|
-|3 | 6.71e-06 | 3.35e-06 | 4.12e-07|
-|5 | 3.27e-08 | 1.15e-06 | 13092.67 |
-|7 | 7.03e-06 | 0.05 | 7.12e+23|
-
+| N\k | 2 | 4| 8 | 10 | 16 | 20 | 40 |
+|----|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 8 | 1.96e-08 | 1.10e-10 | 4.86e-13 | 2.39e-13 | 2.29e-14 | 7.38e-15 | 9.18e-16 |
+| 3 | 1.70e-02 | 1.57e-03 | 1.71e-04 | 8.42e-05 | 1.85e-05 | 9.13e-06 | 1.06e-06 |
+| 5 | 1.39e-04 | 5.55e-06 | 1.14e-07 | 4.58e-08 | 3.71e-09 | 1.26e-09 | 3.58e-11 |
+| 7 | 5.01e-07 | 9.60e-09 | 5.68e-11 | 1.47e-11 | 4.92e-13 | 1.21e-13 | 1.33e-15 |
 
 
 ![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/sinadvord3.gif)    
