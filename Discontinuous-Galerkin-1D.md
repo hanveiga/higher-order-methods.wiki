@@ -21,14 +21,14 @@ The following shows the global L2-error at t=0.1 using different order N for the
 
 ##L2-error at t=0.5
 The following shows the global L2-error at t=0.5 using different order N for the basis polynomials and number of elements K:
-![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/l2norm.png)
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/l2norm_t05.png)
 
 | N\k | 2 | 4| 8 | 10 | 16 | 20 | 40 |
 |----|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 8 | 1.96e-08 | 1.10e-10 | 4.86e-13 | 2.39e-13 | 2.29e-14 | 7.38e-15 | 9.18e-16 |
-| 3 | 1.70e-02 | 1.57e-03 | 1.71e-04 | 8.42e-05 | 1.85e-05 | 9.13e-06 | 1.06e-06 |
-| 5 | 1.39e-04 | 5.55e-06 | 1.14e-07 | 4.58e-08 | 3.71e-09 | 1.26e-09 | 3.58e-11 |
-| 7 | 5.01e-07 | 9.60e-09 | 5.68e-11 | 1.47e-11 | 4.92e-13 | 1.21e-13 | 1.33e-15 |
+| 3 | 3.97e-02 | 1.64e-03 | 2.72e-04 | 1.53e-04 | 3.94e-05 | 2.07e-05 | 2.70e-06|
+| 5 | 3.50e-04 | 1.01e-05 | 2.56e-07 | 6.34e-08 | 2.01e-07 | 2.59e-07 | 3.53e-04|
+| 7 | 3.83e-06 | 2.15e-08 | 1.94e-09 | 4.14e-09 | 8.43e-08 | 1.14e-06 | 2.63e+03|
+| 8 | 1.61e-07 | 8.51e-10 | 1.09e-10 | 5.03e-10 | 5.39e-08 | 1.48e-06 | 1.16e+07|
 
 
 ![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/sinadvord3.gif)    
