@@ -31,6 +31,9 @@ The following shows the global L2-error at t=0.5 using different order N for the
 | 8 | 1.61e-07 | 8.51e-10 | 1.09e-10 | 5.03e-10 | 5.39e-08 | 1.48e-06 | 1.16e+07|
 
 #Using upwind, T=pi
+
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/t_pi_upwind.png)
+
 | N\k | 2 | 4| 8 | 10 | 16 | 20 | 40 |
 |----|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 8 | 4.16e-07 | 4.00e-10 | 2.85e-11 | 1.12e-11 | 6.74e-13 | 9.57e-13 | 2.50e-10 |
