@@ -30,6 +30,13 @@ The following shows the global L2-error at t=0.5 using different order N for the
 | 7 | 3.83e-06 | 2.15e-08 | 1.94e-09 | 4.14e-09 | 8.43e-08 | 1.14e-06 | 2.63e+03|
 | 8 | 1.61e-07 | 8.51e-10 | 1.09e-10 | 5.03e-10 | 5.39e-08 | 1.48e-06 | 1.16e+07|
 
+#Using upwind, T=pi
+| N\k | 2 | 4| 8 | 10 | 16 | 20 | 40 |
+|----|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 8 | 4.16e-07 | 4.00e-10 | 2.85e-11 | 1.12e-11 | 6.74e-13 | 9.57e-13 | 2.50e-10 |
+| 3 | 5.15e-03 | 2.77e-03 | 5.79e-04 | 3.05e-04 | 7.03e-05 | 3.36e-05 | 3.15e-06 |
+| 5 | 6.01e-05 | 1.51e-05 | 7.17e-07 | 2.39e-07 | 2.10e-08 | 6.39e-09 | 1.47e-10 |
+| 7 | 5.56e-07 | 4.00e-08 | 5.39e-10 | 1.30e-10 | 7.31e-12 | 2.93e-12 | 1.92e-12 |
 
 ![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/sinadvord3.gif)    
 Example of advection of the sin fct, polynomials of order 3
