@@ -63,6 +63,8 @@ Full implementation is on the code and more details can be on "Nodal Discontinuo
 | 4 | 2.46e-04 | 1.39e-05 | 2.48e-06 | 6.19e-07 | 9.75e-08 | 5.45e-09 |  
 | 5 | 4.74e-05 | 3.12e-06 | 2.39e-08 | 6.94e-10 | 1.56e-10 | 9.54e-11 |  
 
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/foo_modal.png)
+
 # Nodal ssp5
 | N\k | 2 | 4| 8 | 10 | 16 | 20 | 40 | 
 |----|:---:|:---:|:---:|:---:|:---:|:---:|:---:| 
@@ -71,3 +73,4 @@ Full implementation is on the code and more details can be on "Nodal Discontinuo
 | 4 | 5.57e-03 | 2.59e-05 | 6.94e-07 | 1.59e-07 | 1.46e-08 | 4.73e-09 | 
 | 5 | 2.41e-04 | 4.57e-06 | 8.49e-08 | 1.69e-08 | 7.87e-10 | 1.92e-10 |  
 
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/foo_nodal.png)
