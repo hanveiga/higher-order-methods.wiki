@@ -73,4 +73,4 @@ Full implementation is on the code and more details can be on "Nodal Discontinuo
 | 5 | 1.97e-04 | 3.73e-06 | 6.93e-08 | 1.38e-08 | 6.42e-10 | 1.57e-10 |  
 | 4 | 4.31e-03 | 2.01e-05 | 5.38e-07 | 1.23e-07 | 1.13e-08 | 3.66e-09 |  
 
-![](https://www.dropbox.com/s/lfodp12yi0krw1q/t01_convergence_nodal.png)
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/t01_convergence_nodal.png)
