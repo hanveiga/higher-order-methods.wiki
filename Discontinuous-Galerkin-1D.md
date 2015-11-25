@@ -61,16 +61,15 @@ Full implementation is on the code and more details can be on "Nodal Discontinuo
 | 2 | 9.48e-02 | 1.33e-03 | 7.52e-05 | 4.04e-05 | 2.86e-06 | 1.07e-06 |  
 | 3 | 4.44e-03 | 6.90e-04 | 7.01e-05 | 2.45e-05 | 2.58e-06 | 6.03e-07 |  
 | 4 | 2.46e-04 | 1.39e-05 | 2.48e-06 | 6.19e-07 | 9.75e-08 | 5.45e-09 |  
-| 5 | 4.74e-05 | 3.12e-06 | 2.39e-08 | 6.94e-10 | 1.56e-10 | 9.54e-11 |  
-
-![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/foo_modal.png)
+| 5 | 4.74e-05 | 3.12e-06 | 2.39e-08 | 6.94e-10 | 1.56e-10 | 9.54e-11 |
+![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/t01_convergence_modal.png)
 
 # Nodal ssp5
 | N\k | 2 | 4| 8 | 10 | 16 | 20 | 40 | 
 |----|:---:|:---:|:---:|:---:|:---:|:---:|:---:| 
-| 3 | 2.03e-02 | 1.74e-03 | 6.52e-05 | 2.43e-05 | 2.83e-06 | 1.02e-06 |  
 | 2 | 2.27e-01 | 2.45e-03 | 4.79e-04 | 1.31e-04 | 2.41e-05 | 1.41e-05 |  
-| 5 | 1.97e-04 | 3.73e-06 | 6.93e-08 | 1.38e-08 | 6.42e-10 | 1.57e-10 |  
+| 3 | 2.03e-02 | 1.74e-03 | 6.52e-05 | 2.43e-05 | 2.83e-06 | 1.02e-06 |  
 | 4 | 4.31e-03 | 2.01e-05 | 5.38e-07 | 1.23e-07 | 1.13e-08 | 3.66e-09 |  
+| 5 | 1.97e-04 | 3.73e-06 | 6.93e-08 | 1.38e-08 | 6.42e-10 | 1.57e-10 |  
 
 ![](https://dl.dropboxusercontent.com/u/7825087/high-order-wiki/t01_convergence_nodal.png)
